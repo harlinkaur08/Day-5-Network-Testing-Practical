@@ -1,0 +1,49 @@
+SHREEJI PHARMACY
+Day 5 – Task 3: Network Path Comparison
+
+TEST 1 – HOME WI-FI
+
+Command:
+tracert -4 -d example.com
+
+Tracing route to example.com [104.20.23.154]
+
+1    1 ms    <1 ms    <1 ms    192.168.1.1
+2    66 ms    20 ms    20 ms    10.240.170.222
+3    *       *       *       Request timed out.
+4    157 ms    23 ms    37 ms    182.78.248.109
+5    43 ms    35 ms    46 ms    116.119.156.85
+6    45 ms    *       *       182.79.146.23
+7    46 ms    33 ms    35 ms    162.158.226.89
+8    44 ms    69 ms    35 ms    104.20.23.154
+
+Trace complete.
+
+Home Wi-Fi Gateway: 192.168.1.1
+
+TEST 2 – IPHONE HOTSPOT
+
+Command:
+tracert -4 -d example.com
+
+Tracing route to example.com [104.20.23.154]
+
+1    4 ms    2 ms    2 ms    172.20.10.1
+2    142 ms    204 ms    180 ms    192.168.17.10
+3    63 ms    38 ms    40 ms    192.168.16.125
+4    29 ms    79 ms    33 ms    192.168.19.2
+5    62 ms    23 ms    38 ms    192.168.19.49
+6    56 ms    38 ms    34 ms    192.168.252.35
+7    47 ms    31 ms    45 ms    125.20.216.10
+8    50 ms    24 ms    119 ms    125.20.216.9
+9    63 ms    46 ms    78 ms    116.119.73.209
+10    *    *    *    Request timed out.
+11    87 ms    74 ms    78 ms    162.158.226.93
+12    73 ms    77 ms    123 ms    104.20.23.154
+
+Trace complete.
+
+iPhone Hotspot Gateway: 172.20.10.1
+
+CONCLUSION:
+The home Wi-Fi route starts with gateway 192.168.1.1, while the iPhone hotspot route starts with gateway 172.20.10.1. Both routes successfully reached the destination.

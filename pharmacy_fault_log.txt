@@ -1,0 +1,50 @@
+SHREEJI PHARMACY
+Day 5 – Task 2: Hotspot Fault Log
+
+Network: iPhone Mobile Hotspot
+
+Test 1 – Gateway Ping (Mobile Data OFF)
+
+Command:
+ping 172.20.10.1 -n 4
+
+Result:
+Sent = 4, Received = 4, Lost = 0 (0% loss)
+Average = 3 ms
+
+Status: PASS
+
+Test 2 – Internet Ping (Mobile Data OFF)
+
+Command:
+ping example.com -n 4
+
+Result:
+Sent = 4, Received = 3, Lost = 1 (25% loss)
+Average = 111 ms
+
+Status: PARTIAL – Internet remained reachable.
+
+Test 3 – DNS Lookup (Mobile Data OFF)
+
+Command:
+nslookup example.com
+
+Result:
+DNS lookup succeeded. The domain resolved to IPv6 and IPv4 addresses.
+
+Status: PASS
+
+Test 4 – Internet Ping (Mobile Data ON)
+
+Command:
+ping example.com -n 4
+
+Result:
+Sent = 4, Received = 4, Lost = 0 (0% loss)
+Average = 105 ms
+
+Status: PASS
+
+Conclusion:
+The laptop maintained communication with the hotspot gateway. Internet access remained partially available when mobile data was OFF and worked successfully after mobile data was turned ON.

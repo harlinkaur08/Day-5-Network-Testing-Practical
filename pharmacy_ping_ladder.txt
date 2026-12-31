@@ -1,0 +1,65 @@
+SHREEJI PHARMACY
+Day 5 – Task 1: Ping Ladder Report
+
+Network: Home Wi-Fi
+Laptop IP Address: 192.168.1.5
+Default Gateway: 192.168.1.1
+
+### Test 1 – Loopback Test
+
+Command:
+ping 127.0.0.1 -n 4
+
+Output:
+Sent = 4, Received = 4, Lost = 0 (0% loss)
+Average = 0ms
+
+Result: PASS
+
+### Test 2 – Own IP Address
+
+Command:
+ping 192.168.1.5 -n 4
+
+Output:
+Sent = 4, Received = 4, Lost = 0 (0% loss)
+Average = 0ms
+
+Result: PASS
+
+### Test 3 – Default Gateway
+
+Command:
+ping 192.168.1.1 -n 4
+
+Output:
+Sent = 4, Received = 4, Lost = 0 (0% loss)
+Average = 2ms
+
+Result: PASS
+
+### Test 4 – Internet Connectivity
+
+Command:
+ping example.com -n 4
+
+Output:
+Resolved IPv6 address: 2606:4700:91b5:72db:f21b:919:ef6b:ff98
+Sent = 4, Received = 4, Lost = 0 (0% loss)
+Average = 43ms
+
+Result: PASS
+
+### Test 5 – Expected Failure
+
+Command:
+ping 192.0.2.1 -n 4
+
+Output:
+Sent = 4, Received = 0, Lost = 4 (100% loss)
+All four requests timed out.
+
+Result: EXPECTED FAIL
+
+### Conclusion
+The laptop successfully passed the loopback, own IP, default gateway, and internet connectivity tests. The reserved documentation IP address did not respond, as expected.
